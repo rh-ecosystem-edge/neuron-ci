@@ -20,6 +20,7 @@ from operators.constants import (
     NFD_SUBSCRIPTION,
 )
 from operators.install import uninstall_operator
+from operators.rbac import delete_kmm_module_access_grant
 
 if TYPE_CHECKING:
     from operators.oc import OcRunner
@@ -83,6 +84,12 @@ def cleanup_operators(oc: OcRunner) -> None:
         )
     except Exception as exc:
         errors.append(f"NFD operator: {exc}")
+
+    # Delete KMM module access grant created during install
+    try:
+        delete_kmm_module_access_grant(oc)
+    except Exception as exc:
+        errors.append(f"KMM module access grant: {exc}")
 
     if errors:
         print(f"\nCleanup completed with {len(errors)} error(s):")
