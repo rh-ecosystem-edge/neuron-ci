@@ -1,6 +1,6 @@
 """Grant the Neuron operator service account permission to manage KMM Modules.
 
-KMM >= 2.8.1 ships a cluster-scoped ValidatingAdmissionPolicy
+KMM v2.5.5/v2.7.3/v2.8.1+ (CVE-2026-155139) ships a cluster-scoped ValidatingAdmissionPolicy
 ("kmm-resource-access", CVE-2026-155139) that denies create/update of
 Module and BootModuleConfig resources unless the requester holds the
 matching custom verb on the target Namespace object:
