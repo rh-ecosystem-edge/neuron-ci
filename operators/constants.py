@@ -32,6 +32,9 @@ NEURON_CATALOG = "community-operators"
 NEURON_CHANNEL = "Fast"
 NEURON_OPERATOR_GROUP = "neuron-operator-group"
 NEURON_SUBSCRIPTION = "neuron-subscription"
+# Service account created by the Neuron operator OLM bundle. It needs the
+# manage-kmm-modules verb on the namespace for KMM >= 2.8.1 admission policy.
+NEURON_OPERATOR_SERVICE_ACCOUNT = "awslabs-gpu-operator-controller-manager"
 
 # Use the Stable channel for DRA and allow OLM to select its latest available
 # Neuron Operator release. The subscription must not pin an initial CSV: OLM

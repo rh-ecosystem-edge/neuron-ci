@@ -48,6 +48,7 @@ from operators.constants import (
     NFD_SUBSCRIPTION,
 )
 from operators.install import install_operator
+from operators.rbac import ensure_kmm_module_access_grant
 from operators.wait import (
     wait_for_dra_driver,
     wait_for_dra_resources,
@@ -144,6 +145,12 @@ def install_operators(oc: OcRunner, config: NeuronInstallConfig) -> None:
         starting_csv="",
         timeout=config.operator_timeout,
     )
+
+    # KMM >= 2.8.1 enforces a ValidatingAdmissionPolicy ("kmm-resource-access",
+    # CVE-2026-155139) that denies Module writes unless the writer holds the
+    # manage-kmm-modules verb on the target namespace. Ensure the Neuron
+    # operator service account can create its Module.
+    ensure_kmm_module_access_grant(oc)
 
     # Step 6-7: Create NFD rule and wait for node labels
     create_neuron_nfd_rule(oc)
