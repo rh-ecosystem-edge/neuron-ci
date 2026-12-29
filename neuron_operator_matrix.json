@@ -1491,6 +1491,17 @@
                 "ocp_full_version": "4.21",
                 "neuron_operator_version": "unknown",
                 "neuron_driver_version": "unknown",
+                "test_status": "error",
+                "prow_job_url": "https://prow.ci.openshift.org/view/gs/test-platform-results-public/logs/periodic-ci-rh-ecosystem-edge-neuron-ci-main-4.21-stable-aws-neuron-operator-e2e-weekly/2137791050662547456",
+                "job_timestamp": "1798525879",
+                "kmm_sanity_status": "N/A",
+                "kserve_status": "N/A",
+                "dra_status": "N/A"
+            },
+            {
+                "ocp_full_version": "4.21",
+                "neuron_operator_version": "unknown",
+                "neuron_driver_version": "unknown",
                 "test_status": "FAILURE",
                 "prow_job_url": "https://prow.ci.openshift.org/view/gs/test-platform-results-public/logs/periodic-ci-rh-ecosystem-edge-neuron-ci-main-4.21-stable-aws-neuron-operator-dra-e2e-weekly/2135918827383296000",
                 "job_timestamp": "1798087564",
@@ -2846,6 +2857,17 @@
     "5.0": {
         "notes": [],
         "tests": [
+            {
+                "ocp_full_version": "5.0",
+                "neuron_operator_version": "unknown",
+                "neuron_driver_version": "unknown",
+                "test_status": "FAILURE",
+                "prow_job_url": "https://prow.ci.openshift.org/view/gs/test-platform-results-public/logs/periodic-ci-rh-ecosystem-edge-neuron-ci-main-5.0-stable-aws-neuron-operator-dra-e2e-weekly/2137730716534837248",
+                "job_timestamp": "1798513306",
+                "kmm_sanity_status": "N/A",
+                "kserve_status": "N/A",
+                "dra_status": "N/A"
+            },
             {
                 "ocp_full_version": "5.0",
                 "neuron_operator_version": "unknown",
